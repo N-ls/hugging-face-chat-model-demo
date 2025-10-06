@@ -18,8 +18,11 @@ Make sure you have the following installed:
 ## Setup
 
    git clone https://github.com/N-ls/hugging-face-chat-model-demo.git
+   
    cd hugging-face-chat-model-demo
+   
    Run docker compose up -d
+   
    Open your browser and go to: http://localhost:8501/
 
 ## Troubleshooting 
