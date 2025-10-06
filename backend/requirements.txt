@@ -1,0 +1,5 @@
+fastapi==0.118.0
+uvicorn==0.37.0
+pydantic==2.11.10
+llama_cpp_python==0.3.16
+huggingface-hub
